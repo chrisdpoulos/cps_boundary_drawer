@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "north_river",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "the_geom": { "type": "Point", "coordinates": [ -87.72122011376543, 41.96640281721511 ] }, "school_id": "610354", "short_name": "NORTH RIVER", "address": "3729 W LELAND AVE", "grade_cat": "ES", "lat": "41.96641068", "long": "-87.7212259" }, "geometry": { "type": "Point", "coordinates": [ -87.7212259, 41.96641068 ] } }
+]
+}
